@@ -1,0 +1,16 @@
+# Core
+anthropic>=0.40.0
+
+# Embeddings (open-source, runs locally)
+sentence-transformers>=3.0.0
+
+# Vector store
+psycopg[binary]>=3.1.0
+pgvector>=0.3.0
+
+# PDF parsing / ingestion
+pdfplumber>=0.11.0
+unstructured>=0.15.0
+
+# Config
+python-dotenv>=1.0.0
